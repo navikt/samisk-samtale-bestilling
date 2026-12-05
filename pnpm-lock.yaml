@@ -176,8 +176,8 @@ importers:
         specifier: 8.23.0
         version: 8.23.0(@types/react@19.3.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@navikt/nav-dekoratoren-moduler':
-        specifier: 5.0.0-beta.0
-        version: 5.0.0-beta.0(html-react-parser@6.1.10(@types/react@19.3.0)(react@19.2.3))(react@19.2.3)
+        specifier: 5.0.0
+        version: 5.0.0(html-react-parser@6.1.10(@types/react@19.3.0)(react@19.2.3))(react@19.2.3)
       '@preact/compat':
         specifier: 18.3.2
         version: 18.3.2(preact@11.2.0)
@@ -255,8 +255,8 @@ importers:
   server:
     dependencies:
       '@navikt/nav-dekoratoren-moduler':
-        specifier: 5.0.0-beta.0
-        version: 5.0.0-beta.0(@preact/compat@18.3.2(preact@11.2.0))(html-react-parser@6.1.10(@preact/compat@18.3.2(preact@11.2.0))(@types/react@19.3.0))
+        specifier: 5.0.0
+        version: 5.0.0(@preact/compat@18.3.2(preact@11.2.0))(html-react-parser@6.1.10(@preact/compat@18.3.2(preact@11.2.0))(@types/react@19.3.0))
       compression:
         specifier: 1.8.2
         version: 1.8.2(supports-color@5.5.0)
@@ -639,8 +639,8 @@ packages:
   '@navikt/ds-tokens@8.23.0':
     resolution: {integrity: sha512-+GXKDpfZixeCblvKJEnSG1/vlZp27xjqX6NNhzs0442Y1jGuEadGUJ+nxndYpmgZ4QcZCE2VEsKvluXctfHVYA==, tarball: https://npm.pkg.github.com/download/@navikt/ds-tokens/8.23.0/569a10706977258093e2ecf396f29884b03562f9}
 
-  '@navikt/nav-dekoratoren-moduler@5.0.0-beta.0':
-    resolution: {integrity: sha512-fagqpZcgXcAVuhf+M69fyq+I9x212FQZ+c/VlEs7CZAVEbU+7UAFYADYzy85/xNxyFCGPmOesYnC7dTEtJwF1A==, tarball: https://npm.pkg.github.com/download/@navikt/nav-dekoratoren-moduler/5.0.0-beta.0/a2449774c6458643cf06d916107f5373e45dc317}
+  '@navikt/nav-dekoratoren-moduler@5.0.0':
+    resolution: {integrity: sha512-upWsQP3MtYwJ+O0K11OD6DQfopWe2dGu5VGeQQ0MEHnqYdC/gjHu8NMA3LV+z8JYeJnTKtvles6KXkLlWKJUJg==, tarball: https://npm.pkg.github.com/download/@navikt/nav-dekoratoren-moduler/5.0.0/ef077eb2d93b44e607ccb738cfa093bcc29ef798}
     engines: {node: 24.x || 26.x}
     peerDependencies:
       html-react-parser: '>=5.x'
@@ -3098,7 +3098,7 @@ snapshots:
 
   '@navikt/ds-tokens@8.23.0': {}
 
-  '@navikt/nav-dekoratoren-moduler@5.0.0-beta.0(@preact/compat@18.3.2(preact@11.2.0))(html-react-parser@6.1.10(@preact/compat@18.3.2(preact@11.2.0))(@types/react@19.3.0))':
+  '@navikt/nav-dekoratoren-moduler@5.0.0(@preact/compat@18.3.2(preact@11.2.0))(html-react-parser@6.1.10(@preact/compat@18.3.2(preact@11.2.0))(@types/react@19.3.0))':
     dependencies:
       '@navikt/analytics-types': 0.0.13
       csp-header: 6.4.0
@@ -3106,7 +3106,7 @@ snapshots:
       js-cookie: 3.0.8
       react: '@preact/compat@18.3.2(preact@11.2.0)'
 
-  '@navikt/nav-dekoratoren-moduler@5.0.0-beta.0(html-react-parser@6.1.10(@types/react@19.3.0)(react@19.2.3))(react@19.2.3)':
+  '@navikt/nav-dekoratoren-moduler@5.0.0(html-react-parser@6.1.10(@types/react@19.3.0)(react@19.2.3))(react@19.2.3)':
     dependencies:
       '@navikt/analytics-types': 0.0.13
       csp-header: 6.4.0
