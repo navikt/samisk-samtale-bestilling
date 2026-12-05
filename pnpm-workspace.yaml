@@ -4,3 +4,5 @@ minimumReleaseAge: 4320
 allowBuilds:
   esbuild: true
   protobufjs: true
+minimumReleaseAgeExclude:
+  - '@navikt/nav-dekoratoren-moduler@5.0.0-beta.0'
