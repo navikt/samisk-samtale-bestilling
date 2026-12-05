@@ -255,8 +255,8 @@ importers:
   server:
     dependencies:
       '@navikt/nav-dekoratoren-moduler':
-        specifier: 4.6.0
-        version: 4.6.0(@preact/compat@18.3.2(preact@11.2.0))(html-react-parser@6.1.10(@preact/compat@18.3.2(preact@11.2.0))(@types/react@19.3.0))
+        specifier: 5.0.0-beta.0
+        version: 5.0.0-beta.0(@preact/compat@18.3.2(preact@11.2.0))(html-react-parser@6.1.10(@preact/compat@18.3.2(preact@11.2.0))(@types/react@19.3.0))
       compression:
         specifier: 1.8.2
         version: 1.8.2(supports-color@5.5.0)
@@ -626,10 +626,6 @@ packages:
     resolution: {integrity: sha512-ovUm0R2Pe+Uj60FMy9dg0s6mYcB0jDQAXHdHGQHMe1GHU/15lqkoqyyXkdjlHn/hKjJNI56+xlspUTz3oJjevw==, tarball: https://npm.pkg.github.com/download/@navikt/analytics-types/0.0.13/c97e766c2653404ee362936bec5e14e867b0b909}
     engines: {node: '>=20.0.0', npm: '>=9.0.0'}
 
-  '@navikt/analytics-types@0.0.9':
-    resolution: {integrity: sha512-bopCvqEogyFcmrJiBxK/Mr25d6yPKF7GR36MGrJqiHCPJYf1rDu6lK4cpooTG4Q//D/1xTkHRom8ZH5BI6dTew==, tarball: https://npm.pkg.github.com/download/@navikt/analytics-types/0.0.9/5919241a6dbb782eb101fff3234ce5c36d16e942}
-    engines: {node: '>=20.0.0', npm: '>=9.0.0'}
-
   '@navikt/ds-css@8.23.0':
     resolution: {integrity: sha512-F2mErCyfcKUOXXMF56TVW4OtTzLqIceEO/Y3V3opc8B6jh8TfaK4QD2UysmPPZ+QY6XnWKp93X3dsqyIQNTewg==, tarball: https://npm.pkg.github.com/download/@navikt/ds-css/8.23.0/25c581536d7651058a0d1652a6814b4657761dc0}
 
@@ -642,13 +638,6 @@ packages:
 
   '@navikt/ds-tokens@8.23.0':
     resolution: {integrity: sha512-+GXKDpfZixeCblvKJEnSG1/vlZp27xjqX6NNhzs0442Y1jGuEadGUJ+nxndYpmgZ4QcZCE2VEsKvluXctfHVYA==, tarball: https://npm.pkg.github.com/download/@navikt/ds-tokens/8.23.0/569a10706977258093e2ecf396f29884b03562f9}
-
-  '@navikt/nav-dekoratoren-moduler@4.6.0':
-    resolution: {integrity: sha512-1Yrbbmap/zuC5zGic6/+pOp6hbveoApTyMPQEBHB3a4Ac9mMdKqnLJyDtcYJCVhpMByD4KaRm5NgBaLpy17JmA==, tarball: https://npm.pkg.github.com/download/@navikt/nav-dekoratoren-moduler/4.6.0/6c8cbd3d81091b0eb1e35818598aa81b0fc16295}
-    engines: {node: 24.x || 26.x}
-    peerDependencies:
-      html-react-parser: '>=5.x'
-      react: '>=17.x'
 
   '@navikt/nav-dekoratoren-moduler@5.0.0-beta.0':
     resolution: {integrity: sha512-fagqpZcgXcAVuhf+M69fyq+I9x212FQZ+c/VlEs7CZAVEbU+7UAFYADYzy85/xNxyFCGPmOesYnC7dTEtJwF1A==, tarball: https://npm.pkg.github.com/download/@navikt/nav-dekoratoren-moduler/5.0.0-beta.0/a2449774c6458643cf06d916107f5373e45dc317}
@@ -3093,8 +3082,6 @@ snapshots:
 
   '@navikt/analytics-types@0.0.13': {}
 
-  '@navikt/analytics-types@0.0.9': {}
-
   '@navikt/ds-css@8.23.0': {}
 
   '@navikt/ds-react@8.23.0(@types/react@19.3.0)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
@@ -3111,9 +3098,9 @@ snapshots:
 
   '@navikt/ds-tokens@8.23.0': {}
 
-  '@navikt/nav-dekoratoren-moduler@4.6.0(@preact/compat@18.3.2(preact@11.2.0))(html-react-parser@6.1.10(@preact/compat@18.3.2(preact@11.2.0))(@types/react@19.3.0))':
+  '@navikt/nav-dekoratoren-moduler@5.0.0-beta.0(@preact/compat@18.3.2(preact@11.2.0))(html-react-parser@6.1.10(@preact/compat@18.3.2(preact@11.2.0))(@types/react@19.3.0))':
     dependencies:
-      '@navikt/analytics-types': 0.0.9
+      '@navikt/analytics-types': 0.0.13
       csp-header: 6.4.0
       html-react-parser: 6.1.10(@preact/compat@18.3.2(preact@11.2.0))(@types/react@19.3.0)
       js-cookie: 3.0.8
