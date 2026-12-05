@@ -34,7 +34,7 @@ spec:
         - application: tilbakemeldingsmottak-api
           namespace: teamserviceklage
         - application: nav-dekoratoren
-          namespace: personbruker
+          namespace: navno
   azure:
     application:
       enabled: true
