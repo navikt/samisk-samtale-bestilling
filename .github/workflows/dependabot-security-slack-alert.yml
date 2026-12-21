@@ -21,7 +21,7 @@ jobs:
 
       - name: Send Slack notification
         if: github.event_name == 'workflow_dispatch' || steps.metadata.outputs.ghsa-id != ''
-        uses: slackapi/slack-github-action@v4.0.0
+        uses: slackapi/slack-github-action@v4.1.0
         with:
           webhook: ${{ secrets.CODE_REVIEWS_SLACK_WEBHOOK }}
           webhook-type: incoming-webhook
